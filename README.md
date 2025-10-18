@@ -1,2 +1,2 @@
-# first_c1
+# First C1
 Pierwszy wykład z podstaw programowania
